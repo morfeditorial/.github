@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/morfeditorial/.github/main/profile/assets/banner.png" alt="Morf: open source software for creators, communities, and modern web platforms." width="100%">
+</p>
+
 ## About Us
 
 Morf OSS is an open-source organization focused on building modern software for content publishing, digital communities, and creators. We develop modular applications, reusable libraries, and developer tools with an emphasis on clean architecture, extensibility, and long-term maintainability.
